@@ -12,15 +12,12 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # TypeScript
 *.tsbuildinfo
 
 # IDE / Editor files
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -33,3 +30,7 @@ Thumbs.db
 
 # Optional: cache folders
 .cache/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
